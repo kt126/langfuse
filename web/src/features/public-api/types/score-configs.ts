@@ -15,7 +15,7 @@ const ScoreConfigBase = z.object({
   id: z.string(),
   projectId: z.string(),
   name: z.string(),
-  description: z.string().optional(),
+  description: z.string().nullish(),
   createdAt: z.coerce.date(),
   updatedAt: z.coerce.date(),
   isArchived: z.boolean(),
