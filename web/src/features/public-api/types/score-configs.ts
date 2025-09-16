@@ -52,7 +52,7 @@ export const GetScoreConfigResponse = APIScoreConfig;
 // POST /score-configs
 const PostScoreConfigBase = z.object({
   name: z.string(),
-  description: z.string().optional(),
+  description: z.string().nullish(),
 });
 
 export const PostScoreConfigBody = z
